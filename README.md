@@ -1,5 +1,6 @@
 # Space-farer
-Fiction interactive inspiré par Hitchhiker's Guide to the Galaxy de Douglas Adams, et de l'humour britannique de Monty Python.
+Interactive fiction inspired by Hitchhiker's Guide to the Galaxy by Douglas Adams, and the british humor of the Monty Python.
+
 
 # Lien Itch.io 
 [https://art3m1s3010.itch.io/space-farer](https://art3m1s3010.itch.io/space-farer)
