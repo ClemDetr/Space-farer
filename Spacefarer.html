@@ -119,6 +119,8 @@ tw-passage {
 The nearest system is only a few years away so you can either [[go to cryo-sleep-&gt;cryo]] or [[keep yourself entertained -&gt;not sleeping]] during these years.
 
 (set: $planet to (either:&quot;Pandora&quot;,&quot;Blessifia&quot;,&quot;Goldora&quot;))
+(set: $alienAdj to (either:&quot;stringy&quot;,&quot;giant&quot;,&quot;vaporous&quot;,&quot;hat-wearing&quot;))
+(set: $alienForm to (either:&quot;cucumber&quot;,&quot;artichoke&quot;,&quot;carrot&quot;,&quot;platypus&quot;))
 
 (enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.4)))</tw-passagedata><tw-passagedata pid="10" name="fly!" tags="" position="1325,250" size="100,100">Like in the book, to fly you need to fall and miss the ground, by a stroke of genius you know where exactly you can fall and never worry about there being a ground.
 
@@ -167,12 +169,14 @@ By looking through the window you can see that you&#39;ve arrived to the new sys
 (enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.4)))</tw-passagedata><tw-passagedata pid="15" name="radioactive" tags="" position="475,650" size="100,100">WHY WOULD YOU GO THERE !!!  HAVEN&#39;T YOU HEARD OF TCHERNOBYL ???
 
 The only safe space on this planet is the ship. You cannot go out. You and all the others are trapped on this planet.
-This is the end of $ship_name
 
-(text-style:&quot;outline&quot;,&quot;expand&quot;,&quot;mirror&quot;)[[[Whats that ? -&gt;alien]]]
+This is the end of the crew of $ship_name...
+
+or is it ?
+
+(text-style:&quot;outline&quot;,&quot;expand&quot;,&quot;mirror&quot;)[[[Knock knock. -&gt;alien]]]
+
 (enchant:?passage,(bg:(gradient: 258, 0,#e5e619,0.2819,#000000,0.7441,#000000,1,#e5e619)))
-
-(link: &quot;Restart&quot;)[(restart:)]
 &lt;style&gt;
 tw-story {
 	background-image : url(&quot;https://wallpaperaccess.com/thumb/1449513.png&quot;)
@@ -554,10 +558,18 @@ tw-story {
 Transmission activated...
 
 You realized that you&#39;ve connected to an alien network. By following the signal you find a space station.
-It doesn&#39;t look anything like what you know... did you just encounter new [[friends]] or [[ennemies]] ?</tw-passagedata><tw-passagedata pid="46" name="alien" tags="" position="300,700" size="100,100">(text-style:&quot;outline&quot;,&quot;mirror&quot;)[- Well, well, well... What do we have here ?]
+It doesn&#39;t look anything like what you know... did you just encounter new [[friends]] or [[ennemies]] ?</tw-passagedata><tw-passagedata pid="46" name="alien" tags="" position="300,675" size="100,100">(text-style:&quot;outline&quot;,&quot;mirror&quot;)[- Well, well, well... What do we have here ?]
+An alien lifeform opens a sas newly adjointed to your ship.
 
-What&#39;s that weird-looking (either:&quot;stringy&quot;,&quot;giant&quot;,&quot;vaporous&quot;,&quot;hat-wearing&quot;) (either:&quot;cucumber&quot;,&quot;artichoke&quot;,&quot;carrot&quot;,&quot;platypus&quot;) talking about ?
+What&#39;s that weird-looking $alienAdj $alienForm talking about ? And why can you mostly understand that language !?
+After a few minutes, you can miraculously understand perfectly what the $alienForm says, with a sort of scottish accent layered on top.
 
+(text-style:&quot;outline&quot;)[First, tae survive on this planet, ye maun choose.]
+The $alienForm gives your crew a bag of blue pills and a bag of red pills.
+
+(text-style:&quot;outline&quot;)[Weel, whit&#39;ll it be ?]
+
+(text-colour:red)[ [[red-&gt;pills]]] or (text-color:blue)[ [[blue-&gt;pills]]]
 (enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.35)))
 &lt;style&gt;
 tw-story {
@@ -567,7 +579,78 @@ tw-link{
 	background-color : black
 }
 &lt;/style&gt;
-</tw-passagedata></tw-storydata>
+</tw-passagedata><tw-passagedata pid="47" name="pills" tags="" position="100,700" size="100,100">It... it tastes like raspberry, why ?
+
+Most of your crew chose the red pills, mistakenly thinking that an obscure reference to a 1999 movie was worth anything on an alien planet.
+
+(text-style:&quot;outline&quot;)[It&#39;s settled, the reid flavour&#39;s superior !!
+
+Ye see, we had a wee disagreement aboot the appeal o&#39; colours for oor new meal pills.
+Thanks tae aw o ye, we could finally settle an answer ! 
+They should also keep ye safe fae the radiation.
+So ye&#39;re formally invited tae come wi me tae Mentral Catrix, where we aw live in peace.]
+
+[[Follow the strange fellow-&gt;Mentral Catrix]] or [[stay in $ship_name-&gt;tin can]] ?
+(enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.35)))
+&lt;style&gt;
+tw-story {
+	background-image : url(&quot;https://wallpaperaccess.com/full/3018725.jpg&quot;)
+}
+tw-link{
+	background-color : black
+}
+&lt;/style&gt;</tw-passagedata><tw-passagedata pid="48" name="Mentral Catrix" tags="" position="0,925" size="100,100">(if:(history: where its name contains &quot;manual&quot;)&#39;s length is 0)[(text-style:&quot;outline&quot;)[Och aye, forgot tae introduce maself !
+
+Ma name’s (either:&quot;Ratifax&quot;)!
+
+And welcome tae Mentral Catrix!]]
+
+In front of you a superb city sprawls amid arid and toxic looking plants.
+Mentral Catrix  is beautiful, and several other $alienAdj $alienForm are moving around.
+
+You and your crew are welcomed, you can finally rest after your perilous journey.
+
+Ye do start tae pick up a wee bit of an accent after a few months, oddly enough, but no enough tae make ye want tae leave yer new hame.
+
+(enchant:?passage,(bg:(hsl:210,0.8039,0.5,0.2)))
+(link: &quot;Restart&quot;)[(restart:)]
+&lt;style&gt;
+tw-story {
+	background-image : url(&quot;https://wallpaperaccess.com/full/1366663.jpg&quot;)
+}
+tw-link{
+	background-color : black
+}
+&lt;/style&gt;</tw-passagedata><tw-passagedata pid="49" name="tin can" tags="" position="150,875" size="100,100">Ok. You stay in $ship_name. Your crew gives you the ship&#39;s key and all follow the alien.
+
+You see them distancing themselves on the horizon.
+
+They have left a ton of food so you won&#39;t starve at least.
+
+[[Go out after them ?-&gt;Mentral Catrix]]  or [[rummage around the ship ?-&gt;manual]]
+(enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.35)))
+&lt;style&gt;
+tw-story {
+	background-image : url(&quot;https://wallpaperaccess.com/full/3018725.jpg&quot;)
+}
+tw-link{
+	background-color : black
+}
+&lt;/style&gt;</tw-passagedata><tw-passagedata pid="50" name="manual" tags="" position="150,1125" size="100,100">You. find. the. (text-style:&quot;bold&quot;,&quot;italic&quot;,&quot;smear&quot;,&quot;tall&quot;)[Manual].
+
+An inifinite universe of possibilities opens to you, and you only have to extand your arm to take your chance (and the control stick).
+
+[[embark on a new journey towards the stars all alone ?-&gt;Lift off]] or maybe you can retrace the steps of your crew and go to [[Mentral Catrix]] ?
+
+(enchant:?passage,(bg:(hsl:240,0.8039,0.5,0.35)))
+&lt;style&gt;
+tw-story {
+	background-image : url(&quot;https://wallpaperaccess.com/full/3018725.jpg&quot;)
+}
+tw-link{
+	background-color : black
+}
+&lt;/style&gt;</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
